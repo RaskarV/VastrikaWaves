@@ -1,0 +1,46 @@
+# Vastrika Waves - crawl rules
+# Replace the domain by running:  py tools/site_tools.py domain https://www.yourdomain.com
+
+# --- Search engines and everyone else -------------------------------------
+User-agent: *
+Allow: /
+Disallow: /pages/admin.html
+Disallow: /pages/cart.html
+Disallow: /pages/checkout.html
+Disallow: /pages/order-confirmation.html
+Disallow: /pages/wishlist.html
+
+# --- AI search / answer-engine crawlers: ALLOWED (they send shoppers to the site) ---
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+User-agent: Applebot
+User-agent: DuckAssistBot
+Allow: /
+Disallow: /pages/admin.html
+Disallow: /pages/cart.html
+Disallow: /pages/checkout.html
+Disallow: /pages/order-confirmation.html
+Disallow: /pages/wishlist.html
+
+# --- AI model-training crawlers: ALLOWED (remove a block, or change Allow to Disallow, to opt out) ---
+User-agent: GPTBot
+User-agent: ClaudeBot
+User-agent: Google-Extended
+User-agent: Applebot-Extended
+Allow: /
+Disallow: /pages/admin.html
+Disallow: /pages/cart.html
+Disallow: /pages/checkout.html
+Disallow: /pages/order-confirmation.html
+Disallow: /pages/wishlist.html
+
+# --- Bulk scrapers / unattributed training crawlers: BLOCKED ---
+User-agent: CCBot
+User-agent: Bytespider
+Disallow: /
+
+Sitemap: https://www.vastrikawaves.com/sitemap.xml
